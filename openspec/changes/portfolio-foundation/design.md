@@ -31,6 +31,9 @@ Tokens live in one CSS file using `@theme`. **Alternative:** plain CSS, which is
 ### Override three vulnerable build packages
 Astro 7.5.4 brings in `css-select`, `css-what` and `domutils` versions with known advisories through `svgo`. `package.json` overrides them with patched versions. Remove the overrides once `svgo` uses patched versions itself. **Alternative:** ignoring the advisories, which would weaken the dependency review gate.
 
+### Build packages are regular dependencies
+Trivy and dependency review skip or relax checks on development dependencies. Astro and Tailwind produce the published site, so they are listed under `dependencies` and get scanned. Test and formatting tools stay in `devDependencies`.
+
 ### System fonts
 No download and no third-party request. **Alternative:** self-hosted fonts, which can be added with the final visual identity.
 
