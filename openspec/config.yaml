@@ -1,0 +1,11 @@
+schema: spec-driven
+
+context: |
+  - Site content is in French. Planning artifacts are in English.
+  - This repository is public. Never commit a phone number, home address,
+    original CV file, or an unapproved email address.
+  - Do not invent experience, dates, results, or testimonials. Leave out
+    anything the subject has not confirmed.
+  - Never publish photos or posters showing the audience or other people.
+    Naming another person needs their agreement.
+  - Visitors are often on mobile phones with limited data: keep pages light.
