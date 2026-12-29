@@ -66,6 +66,10 @@
           {
             "context": "Lint workflows",
             "integration_id": 15368
+          },
+          {
+            "context": "Site checks",
+            "integration_id": 15368
           }
         ]
       }

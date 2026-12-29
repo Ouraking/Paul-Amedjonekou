@@ -1,0 +1,5 @@
+openspec/
+.github/
+dist/
+.astro/
+package-lock.json
